@@ -2,7 +2,7 @@
 <title>Award-Liste 2027 · Trusted Shops und #trstd</title><link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif&family=Hedvig+Letters+Sans&display=swap" rel="stylesheet"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#281d3a;overflow:hidden}
-#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center}
+#stage{position:absolute;left:50%;top:calc(50% - 20px);width:1920px;height:1080px;transform-origin:center}
 section{position:absolute;inset:0;background:#fbfbfb;color:#281d3a;font-family:'Hedvig Letters Sans',Arial,sans-serif;padding:112px 128px 160px;display:none;flex-direction:column;gap:48px}
 section.on{display:flex;animation:fade .35s ease}
 @keyframes fade{from{opacity:0}}
@@ -106,9 +106,9 @@ a{color:inherit}
 <div class="item"><span class="num">6</span><span class="label">Händler-Kunden als Mit-Einreicher</span></div></div><div class="footer"><p>Award-Liste 2027 · Trusted Shops und #trstd</p><p>10</p></div></section><section id="dateien" class="dark full"><div class="head"><p class="pill">Alles zum Nachlesen</p><h2>Die Dateien</h2></div><div class="files"><a href="Dateien/Award_Liste_Trusted_Shops_2027.xlsx"><span class="ft">Excel</span><span class="fn">Award-Liste mit Filtern</span><span class="fd">124 Awards, Top-Empfehlungen, Kalender, geschlossene Awards</span></a><a href="Dateien/Alle_Awards.html" target="_blank"><span class="ft">Browser</span><span class="fn">Alle Awards durchsuchen</span><span class="fd">Filter nach Land, Marke und Sternen, mit Links</span></a><a href="Dateien/Kurzbericht.html" target="_blank"><span class="ft">Bericht</span><span class="fn">Kurzbericht mit Quellen</span><span class="fd">Methode, Prioritäten, Grenzen der Recherche</span></a><a href="Dateien/Recherche-Notizen/index.html" target="_blank"><span class="ft">Ordner</span><span class="fn">Recherche-Notizen</span><span class="fd">Länderdossiers mit allen Quellen-Links</span></a></div></section></div><div id="nav"></div><script>
 const S=[...document.querySelectorAll('section')];let i=0;const nav=document.getElementById('nav');
 function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));nav.textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
-function fit(){const st=document.getElementById('stage');const s=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}
+function fit(){const st=document.getElementById('stage');const s=Math.min(innerWidth/1920,(innerHeight-40)/1080);st.style.transform='translate(-50%,-50%) scale('+s+')';}
 addEventListener('resize',fit);fit();
 addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1)});
 document.addEventListener('click',e=>{if(e.target.closest('a'))return;go(e.clientX>innerWidth/3?i+1:i-1)});
 go((parseInt(location.hash.slice(1))||1)-1);
-</script></body></html>
+</script><script src="../taskbar.js"></script></body></html>
