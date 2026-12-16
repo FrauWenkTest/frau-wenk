@@ -40,4 +40,4 @@ r.style.display=ok?'':'none';if(ok)n++});cnt.textContent=n+' von 124 Awards';}
 document.querySelectorAll('#t th').forEach((th,i)=>{let asc=true;th.onclick=()=>{const b=document.querySelector('#t tbody');
 const val=r=>{const c=r.children[i];return c.dataset.v!==undefined?c.dataset.v.padStart(9,'0'):c.textContent.trim().toLowerCase()};
 [...b.rows].sort((a,c)=>(val(a)>val(c)?1:-1)*(asc?1:-1)).forEach(r=>b.appendChild(r));asc=!asc;}});
-</script></body></html>
+</script><script src="../../taskbar.js"></script></body></html>
