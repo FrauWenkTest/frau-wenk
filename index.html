@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frau Wenk</title>
+<meta name="claude:search" content="Startseite von Frau Wenk für Kommunikation, Medienarbeit, Partnerschafts-Pitches, Award-Strategien und Recherchen, zugleich Navigator durch alle Kundenprojekte. Man sucht und filtert Projekte nach Kunde und Art und öffnet Berichte, Pitches und Medienanfragen direkt. Kräftiges Kobaltblau mit großer Wortmarke, weißer Grund und pinkfarbene Akzente.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1330);--ink:light-dark(#14172b,#eef0fb);--soft:light-dark(#55596e,#a9aed0);--line:light-dark(#dcdfe9,#2a3060);--card:light-dark(#fff,#161b42);--blue:#2340d8;--pink:#ff5c7a;--chip:light-dark(#eef1ff,#1d2457)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Instrument Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+html{scroll-padding-top:20px}
+header{background:var(--blue);color:#fff;padding:28px 0 64px;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:56px}
+.top b{font:400 22px 'DM Serif Display',Georgia,serif}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:24px;font-size:15px;border:1px solid rgba(255,255,255,.35)}
+.top nav a:hover,.top nav a:focus-visible{background:#fff;color:var(--blue);outline:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:end}
+.mark{font:400 clamp(72px,13vw,176px)/.88 'DM Serif Display',Georgia,serif;letter-spacing:-.02em;margin:0 0 28px}
+.mark span{color:var(--pink)}
+.hero p{font-size:20px;max-width:46ch;margin:0;color:#e4e8ff}
+.svc{display:grid;gap:2px;background:rgba(255,255,255,.25);border-radius:4px;overflow:hidden}
+.svc div{background:#1c35bd;padding:16px 20px;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 12px}
+.svc i{font:400 28px/1 'DM Serif Display',Georgia,serif;color:var(--pink);font-style:normal;grid-row:span 2}
+.svc b{font-weight:600}
+.svc span{font-size:15px;color:#cdd4ff}
+#projekte{padding:56px 0 72px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap;margin-bottom:24px}
+h2{font-size:clamp(34px,4.4vw,48px)}
+.head p{margin:6px 0 0;color:var(--soft);max-width:60ch}
+.count{font:400 64px/1 'DM Serif Display',Georgia,serif;color:var(--blue)}
+:root[data-theme=dark] .count{color:var(--pink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .count{color:var(--pink)}}
+.count small{display:block;font:15px 'Instrument Sans',Arial,sans-serif;color:var(--soft);text-align:right}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:14px}
+input[type=search]{width:100%;font:16px 'Instrument Sans',Arial,sans-serif;padding:12px 16px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-height:48px}
+input[type=search]:focus{outline:none;border-color:var(--blue)}
+.kbd{font-size:14px;color:var(--soft)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chips button{font:15px 'Instrument Sans',Arial,sans-serif;padding:9px 16px;border-radius:24px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.chips button em{font-style:normal;opacity:.7;margin-left:4px}
+.client{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:24px;padding:24px 0;border-top:2px solid var(--ink)}
+.client h3{font-size:30px}
+.client p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.client .open{display:inline-block;margin-top:14px;background:var(--pink);color:#14172b;text-decoration:none;padding:9px 18px;border-radius:24px;font-size:15px;font-weight:600}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:start}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:var(--card);text-decoration:none;min-height:44px}
+.it:hover,.it:focus-visible{border-color:var(--blue);outline:2px solid var(--blue);outline-offset:-1px}
+.it b{font-weight:600;line-height:1.35}
+.it time{font-size:13px;color:var(--soft);white-space:nowrap}
+.it span{grid-column:1/-1;font-size:13px;color:var(--soft)}
+.it span u{text-decoration:none;background:var(--chip);color:var(--ink);padding:1px 8px;border-radius:3px;margin-right:6px}
+.empty{padding:32px 0;color:var(--soft);display:none}
+.legend{font-size:14px;color:var(--soft);margin-top:24px}
+footer{background:var(--blue);color:#dfe4ff;padding:32px 0;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero,.client{grid-template-columns:minmax(0,1fr)}.items{grid-template-columns:minmax(0,1fr)}.top{margin-bottom:36px}.kbd{display:none}.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="top"><b>Frau Wenk</b><nav><a href="#leistungen">Leistungen</a><a href="#projekte">Projekte</a></nav></div>
+<div class="hero">
+<div>
+<h1 class="mark">Frau<br>Wenk<span>.</span></h1>
+<p>Kommunikation mit Substanz: Medienarbeit, Partnerschafts-Pitches, Award-Strategien und Recherchen, die Teams sofort weiterverwenden können.</p>
+</div>
+<div class="svc" id="leistungen"></div>
+</div>
+</div></header>
+
+<main id="projekte"><div class="w">
+<div class="head">
+<div><h2>Kundenprojekte</h2><p>Alle Berichte, Pitches und Entwürfe nach Kunde. Lokale Dateien liegen in diesem Ordner, Links auf claude.ai öffnen sich nur mit dem eigenen Login.</p></div>
+<div class="count"><span id="n">0</span><small>Projekte sichtbar</small></div>
+</div>
+<div class="tools"><input type="search" id="q" placeholder="Suchen, z. B. Pitch, Fastly, Award" aria-label="Projekte durchsuchen"><span class="kbd">Taste / springt in die Suche</span></div>
+<div class="chips" id="chips" role="group" aria-label="Nach Kunde filtern"></div>
+<div id="list"></div>
+<p class="empty" id="empty">Nichts gefunden. Suche oder Filter zurücksetzen.</p>
+<p class="legend">Neue Projekte ergänzt man im Array <code>projects</code> am Ende dieser Datei: Kunde, Titel, Art, Datum, Link.</p>
+</div></main>
+
+<footer><div class="w"><span>Frau Wenk</span><span>Stand 16.12.2026</span></div></footer>
+
+<script>
+{
+const svc=[
+ ['Medienarbeit','Antworten auf Medienanfragen, Hintergrundtexte, Expertenstimmen'],
+ ['Partnerschafts-Pitches','Kooperationen zwischen Marken, Stiftungen und Verbänden anbahnen'],
+ ['Award-Strategie','Passende Preise finden, bewerten und Fristen planen'],
+ ['Recherche und Briefings','Grundlagen, Marktzahlen und Länderdossiers mit Quellen'],
+ ['Markenauftritt','Logo-Vorschläge und visuelle Konzepte']
+];
+document.getElementById('leistungen').innerHTML=svc.map((s,i)=>`<div><i>${i+1}</i><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+
+const C='https://claude.ai/artifact/';
+const clients={
+ 'Trusted Shops':['Trusted Shops und #trstd','trusted-shops.html'],
+ 'Fastly':['Medienarbeit und Pitches',''],
+ 'CaptionCast':['Marke und Partnerschaften',''],
+ 'Werner-von-Siemens-Ring':['Stiftung, Partnerschafts-Pitch',''],
+ 'SumUp':['Neuer Kunde, Ordner angelegt','']
+};
+const projects=[
+ ['Trusted Shops','Influencer-Basics','Bericht','2026-12-16','Influencer%20Basics/Influencer_Basics.html'],
+ ['Trusted Shops','Award-Liste 2027: Präsentation','Präsentation','2026-12-14','Award%20Liste%202027/Praesentation_Award_Liste_2027.html'],
+ ['Trusted Shops','Award-Liste 2027: Kundenversion','PDF','2026-12-14','Award%20Liste%202027/Fuer_Trusted_Shops_Award_Liste_2027.pdf'],
+ ['Trusted Shops','Award-Liste 2027: Excel','Tabelle','2026-12-14','Award%20Liste%202027/Dateien/Award_Liste_Trusted_Shops_2027.xlsx'],
+ ['Trusted Shops','Award-Liste 2027: Kurzbericht','Bericht','2026-12-14','Award%20Liste%202027/Dateien/Kurzbericht.html'],
+ ['Trusted Shops','Award-Liste 2027: Recherche-Notizen','Recherche','2026-12-14','Award%20Liste%202027/Dateien/Recherche-Notizen/index.html'],
+ ['Fastly','Medienanfrage CHIP.de: Bot-Mythen','Medienanfrage','2026-10-28',C+'9SJMX7Sdqjw1MmgrhpbLgu'],
+ ['Fastly','Medienanfrage The Channel Company: Cloud-Souveränität','Medienanfrage','2026-10-28',C+'Pgs2Ld9an4oyuLXVoaHhyT'],
+ ['Fastly','Medienanfrage CHIP.de','Medienanfrage','2026-10-27',C+'8TrGdbmjYD7dPYWKbzoeVv'],
+ ['Fastly','Katz und Maus: 30 Jahre Wettrüsten zwischen Websites und Bots','Fachartikel','2026-10-27',C+'FbpVHXwMbHcgzT7nohuffL'],
+ ['Fastly','Bot-Mythen auf dem Prüfstand','Fachartikel','2026-10-27',C+'UtXdF6Sjf3ADXXftTeDzHS'],
+ ['Fastly','Partnerschafts-Pitch Fastly × Wikimedia','Pitch','2026-10-21',C+'CPX8s2E4YaaKXNuTszeesa'],
+ ['CaptionCast','Logo-Vorschläge','Design','2026-11-04',C+'1Hxua46xh4s5cZBU23hqNh'],
+ ['CaptionCast','Partnerschafts-Pitch CaptionCast × dzb lesen / DBSV','Pitch','2026-10-21',C+'WGtz3NEUkvNWz3MzXTe6Q8'],
+ ['Werner-von-Siemens-Ring','Partnerschafts-Pitch Stiftung × ArbeiterKind.de','Pitch','2026-10-22',C+'XG7qy9uxJuww7UZjL9qwe9'],
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>{const [y,m,t]=d.split('-');return `${t}.${m}.${y}`};
+const q=document.getElementById('q'),chips=document.getElementById('chips'),list=document.getElementById('list');
+let sel='Alle';
+try{sel=localStorage.getItem('fw-client')||'Alle'}catch(e){}
+if(sel!=='Alle'&&!clients[sel])sel='Alle';
+
+const names=['Alle',...Object.keys(clients)];
+const drawChips=()=>{chips.innerHTML=names.map(n=>{const c=n==='Alle'?projects.length:projects.filter(p=>p[0]===n).length;return `<button type="button" data-c="${esc(n)}" aria-pressed="${n===sel}">${esc(n)}<em>${c}</em></button>`}).join('')};
+
+const draw=()=>{
+ const t=q.value.trim().toLowerCase();
+ let shown=0;
+ list.innerHTML=Object.keys(clients).filter(c=>sel==='Alle'||c===sel).map(c=>{
+  const ps=projects.filter(p=>p[0]===c&&(!t||p.join(' ').toLowerCase().includes(t))).sort((a,b)=>b[3].localeCompare(a[3]));
+  const hit=!t||c.toLowerCase().includes(t)||ps.length;
+  if(!hit)return '';
+  shown+=ps.length;
+  const [sub,home]=clients[c];
+  const items=ps.length?ps.map(p=>{const ext=p[4].startsWith('http');return `<a class="it" href="${esc(p[4])}"${ext?' target="_blank" rel="noopener"':''}><b>${esc(p[1])}</b><time datetime="${p[3]}">${fmt(p[3])}</time><span><u>${esc(p[2])}</u>${ext?'claude.ai':'lokal'}</span></a>`}).join(''):'<p style="margin:0;color:var(--soft)">Noch keine Projekte erfasst.</p>';
+  return `<div class="client"><div><h3>${esc(c)}</h3><p>${esc(sub)}</p>${home?`<a class="open" href="${esc(home)}">Kundenübersicht</a>`:''}</div><div class="items">${items}</div></div>`;
+ }).join('');
+ document.getElementById('n').textContent=shown;
+ document.getElementById('empty').style.display=list.innerHTML?'none':'block';
+};
+
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.c;try{localStorage.setItem('fw-client',sel)}catch(err){}drawChips();draw()});
+q.addEventListener('input',draw);
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'&&document.activeElement===q){q.value='';draw()}});
+drawChips();draw();
+}
+</script>
+</body>
+</html>
